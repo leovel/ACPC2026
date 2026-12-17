@@ -1,0 +1,20 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ACPC2026_A/ACPC2026_A.vcxproj" />
+  <Project Path="ACPC2026_B/ACPC2026_B.vcxproj" />
+  <Project Path="ACPC2026_C/ACPC2026_C.vcxproj" />
+  <Project Path="ACPC2026_D/ACPC2026_D.vcxproj" />
+  <Project Path="ACPC2026_E/ACPC2026_E.vcxproj" />
+  <Project Path="ACPC2026_F/ACPC2026_F.vcxproj" />
+  <Project Path="ACPC2026_G/ACPC2026_G.vcxproj" />
+  <Project Path="ACPC2026_H/ACPC2026_H.vcxproj" />
+  <Project Path="ACPC2026_I/ACPC2026_I.vcxproj" />
+  <Project Path="ACPC2026_J/ACPC2026_J.vcxproj" />
+  <Project Path="ACPC2026_K/ACPC2026_K.vcxproj" />
+  <Project Path="ACPC2026_L/ACPC2026_L.vcxproj" />
+  <Project Path="ACPC2026_M/ACPC2026_M.vcxproj" />
+  <Project Path="ACPC2026_N/ACPC2026_N.vcxproj" />
+</Solution>
